@@ -1,8 +1,8 @@
 {
   "cursors": {
-    "interview_category": 0,
+    "interview_category": 1,
     "swe": 14,
-    "fde_snippet": 1,
+    "fde_snippet": 2,
     "fde_case": 5,
     "martech": 6,
     "leadership": 6,
@@ -10,16 +10,10 @@
     "math_stats": 13
   },
   "pending_interview": {
-    "category": "Martech/AI-product \u2014 personalization architecture, attribution modeling, GenAI content pipelines, measurement under privacy constraints",
-    "question": "You're advising a retail brand that runs a loyalty program with 2 million members. They want to build a personalization engine that serves product recommendations in real time \u2014 both on their website and inside a weekly email digest. They currently use a third-party CDP (Customer Data Platform) for segmentation and a separate email service provider for sends. Their data science team is small (three people). Walk me through how you would design the architecture for this personalization system, what you would buy versus build, and how you would measure whether the personalization is actually working \u2014 keeping in mind that email open and click tracking is increasingly unreliable due to privacy changes like Apple Mail Privacy Protection."
+    "category": "Coding/DS&A \u2014 arrays & strings, hashing, trees & graphs, recursion & dynamic programming, complexity analysis (senior-level: reasoning about it, not grinding it)",
+    "question": "You have a list of log entries, each represented as a pair: a session ID (a string) and a duration in seconds (an integer). The same session ID can appear multiple times across the list. Write a function that returns the top K session IDs by total accumulated duration. If two session IDs have the same total duration, break ties alphabetically. Walk me through your approach, the data structures you would choose, and the time and space complexity of your solution."
   },
   "history": [
-    {
-      "date": "2026-11-21",
-      "day_name": "Saturday",
-      "pillar_label": "Engineering leadership / EM-for-AI-teams",
-      "concept_summary": "Roadmap planning under AI tooling churn: anchor on outcomes, tier horizons, abstract vendor dependencies."
-    },
     {
       "date": "2026-11-22",
       "day_name": "Sunday",
@@ -61,6 +55,12 @@
       "day_name": "Saturday",
       "pillar_label": "Engineering leadership / EM-for-AI-teams",
       "concept_summary": "Build vs buy AI infrastructure: buy commodity layers, build differentiated workflows and data logic."
+    },
+    {
+      "date": "2026-11-29",
+      "day_name": "Sunday",
+      "pillar_label": "Review & spaced-repetition quiz",
+      "concept_summary": "Weekly spaced-repetition recap and quiz across Monday-Saturday AI, Kafka, FDE, Martech, and EM topics."
     }
   ]
 }
