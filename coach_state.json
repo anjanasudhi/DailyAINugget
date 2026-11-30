@@ -1,25 +1,19 @@
 {
   "cursors": {
-    "interview_category": 1,
+    "interview_category": 2,
     "swe": 14,
-    "fde_snippet": 2,
+    "fde_snippet": 3,
     "fde_case": 5,
     "martech": 6,
     "leadership": 6,
-    "ai_ml": 13,
-    "math_stats": 13
+    "ai_ml": 14,
+    "math_stats": 14
   },
   "pending_interview": {
-    "category": "Coding/DS&A \u2014 arrays & strings, hashing, trees & graphs, recursion & dynamic programming, complexity analysis (senior-level: reasoning about it, not grinding it)",
-    "question": "You have a list of log entries, each represented as a pair: a session ID (a string) and a duration in seconds (an integer). The same session ID can appear multiple times across the list. Write a function that returns the top K session IDs by total accumulated duration. If two session IDs have the same total duration, break ties alphabetically. Walk me through your approach, the data structures you would choose, and the time and space complexity of your solution."
+    "category": "System design (general) \u2014 scalability patterns; designing common systems like a URL shortener, rate limiter, chat system, notification system",
+    "question": "You are asked to design a rate limiter \u2014 a component that controls how many requests a client (identified by API key or user ID) can make to a service within a given time window. The system needs to handle 100,000 requests per second across a distributed cluster of application servers, support multiple rate-limiting rules (e.g., 100 requests per minute and 1,000 requests per hour for the same client), and return a decision (allow or reject) with very low latency. Walk me through your high-level design, the data structures and storage layer you would use, and how you handle the challenges that arise specifically because the servers are distributed rather than a single machine."
   },
   "history": [
-    {
-      "date": "2026-11-22",
-      "day_name": "Sunday",
-      "pillar_label": "Review & spaced-repetition quiz",
-      "concept_summary": "Weekly spaced-repetition recap and quiz across Monday-Saturday AI/engineering concepts."
-    },
     {
       "date": "2026-11-23",
       "day_name": "Monday",
@@ -61,6 +55,12 @@
       "day_name": "Sunday",
       "pillar_label": "Review & spaced-repetition quiz",
       "concept_summary": "Weekly spaced-repetition recap and quiz across Monday-Saturday AI, Kafka, FDE, Martech, and EM topics."
+    },
+    {
+      "date": "2026-11-30",
+      "day_name": "Monday",
+      "pillar_label": "AI/ML core concepts",
+      "concept_summary": "Expectation/variance as foundations; batch norm vs layer norm in neural networks."
     }
   ]
 }
