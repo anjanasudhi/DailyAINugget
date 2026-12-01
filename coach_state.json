@@ -1,8 +1,8 @@
 {
   "cursors": {
-    "interview_category": 2,
+    "interview_category": 3,
     "swe": 14,
-    "fde_snippet": 3,
+    "fde_snippet": 4,
     "fde_case": 5,
     "martech": 6,
     "leadership": 6,
@@ -10,16 +10,10 @@
     "math_stats": 14
   },
   "pending_interview": {
-    "category": "System design (general) \u2014 scalability patterns; designing common systems like a URL shortener, rate limiter, chat system, notification system",
-    "question": "You are asked to design a rate limiter \u2014 a component that controls how many requests a client (identified by API key or user ID) can make to a service within a given time window. The system needs to handle 100,000 requests per second across a distributed cluster of application servers, support multiple rate-limiting rules (e.g., 100 requests per minute and 1,000 requests per hour for the same client), and return a decision (allow or reject) with very low latency. Walk me through your high-level design, the data structures and storage layer you would use, and how you handle the challenges that arise specifically because the servers are distributed rather than a single machine."
+    "category": "System design (ML/AI-specific) \u2014 RAG at scale, eval pipeline design, recommendation systems, agent platforms, feature store design",
+    "question": "You are asked to design an evaluation (eval) pipeline for a customer-facing AI assistant that uses RAG \u2014 Retrieval-Augmented Generation, a pattern where the model looks up relevant documents before generating a response, so answers are grounded in specific source material rather than just the model's training. The assistant handles about 50,000 queries per day across a mix of question types: factual lookups, multi-step reasoning, and tasks that require the model to decline gracefully when it doesn't know. Your team wants to continuously measure whether the assistant is getting better or worse as the underlying model, retrieval index, and prompt templates change from week to week. Walk me through how you would design the evaluation pipeline end to end \u2014 including what you would measure, how you would generate or curate test cases, how you handle the parts of quality that are hard to measure automatically, and how you would make the results actionable for the engineering team."
   },
   "history": [
-    {
-      "date": "2026-11-23",
-      "day_name": "Monday",
-      "pillar_label": "AI/ML core concepts",
-      "concept_summary": "Conditional probability and Bayes' theorem; regularization techniques (L1, L2, dropout, early stopping) for deep nets."
-    },
     {
       "date": "2026-11-24",
       "day_name": "Tuesday",
@@ -61,6 +55,12 @@
       "day_name": "Monday",
       "pillar_label": "AI/ML core concepts",
       "concept_summary": "Expectation/variance as foundations; batch norm vs layer norm in neural networks."
+    },
+    {
+      "date": "2026-12-02",
+      "day_name": "Wednesday",
+      "pillar_label": "AI + engineering news roundup",
+      "concept_summary": "Weekly AI/eng news: Amazon Ergo open model, Anthropic safety delay, Nvidia GPU tracking, OpenAI safety standards"
     }
   ]
 }
