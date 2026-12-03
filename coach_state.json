@@ -1,25 +1,19 @@
 {
   "cursors": {
-    "interview_category": 3,
+    "interview_category": 4,
     "swe": 14,
     "fde_snippet": 4,
-    "fde_case": 5,
+    "fde_case": 6,
     "martech": 6,
     "leadership": 6,
     "ai_ml": 14,
     "math_stats": 14
   },
   "pending_interview": {
-    "category": "System design (ML/AI-specific) \u2014 RAG at scale, eval pipeline design, recommendation systems, agent platforms, feature store design",
-    "question": "You are asked to design an evaluation (eval) pipeline for a customer-facing AI assistant that uses RAG \u2014 Retrieval-Augmented Generation, a pattern where the model looks up relevant documents before generating a response, so answers are grounded in specific source material rather than just the model's training. The assistant handles about 50,000 queries per day across a mix of question types: factual lookups, multi-step reasoning, and tasks that require the model to decline gracefully when it doesn't know. Your team wants to continuously measure whether the assistant is getting better or worse as the underlying model, retrieval index, and prompt templates change from week to week. Walk me through how you would design the evaluation pipeline end to end \u2014 including what you would measure, how you would generate or curate test cases, how you handle the parts of quality that are hard to measure automatically, and how you would make the results actionable for the engineering team."
+    "category": "Behavioral/leadership \u2014 conflict resolution, prioritization under ambiguity, influence without authority, giving hard feedback, scaling a team through change",
+    "question": "You're leading an AI engineering team embedded in a client organization. A senior stakeholder on the client side is pushing you to move faster on deploying a new AI feature, and they're explicitly telling you to skip the data review process because \"legal always slows everything down.\" You believe skipping it creates real risk, but you don't have formal authority over this stakeholder. How do you handle it?"
   },
   "history": [
-    {
-      "date": "2026-11-24",
-      "day_name": "Tuesday",
-      "pillar_label": "Software & systems engineering",
-      "concept_summary": "Kafka streaming fundamentals: events, topics, partitions, producers, consumers, offsets, brokers."
-    },
     {
       "date": "2026-11-25",
       "day_name": "Wednesday",
@@ -61,6 +55,12 @@
       "day_name": "Wednesday",
       "pillar_label": "AI + engineering news roundup",
       "concept_summary": "Weekly AI/eng news: Amazon Ergo open model, Anthropic safety delay, Nvidia GPU tracking, OpenAI safety standards"
+    },
+    {
+      "date": "2026-12-03",
+      "day_name": "Thursday",
+      "pillar_label": "FDE case study / client scenario",
+      "concept_summary": "FDE framework for navigating compliance and data privacy constraints in regulated client environments."
     }
   ]
 }
