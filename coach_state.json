@@ -1,25 +1,19 @@
 {
   "cursors": {
-    "interview_category": 4,
+    "interview_category": 5,
     "swe": 14,
-    "fde_snippet": 4,
+    "fde_snippet": 5,
     "fde_case": 6,
-    "martech": 6,
+    "martech": 7,
     "leadership": 6,
     "ai_ml": 14,
     "math_stats": 14
   },
   "pending_interview": {
-    "category": "Behavioral/leadership \u2014 conflict resolution, prioritization under ambiguity, influence without authority, giving hard feedback, scaling a team through change",
-    "question": "You're leading an AI engineering team embedded in a client organization. A senior stakeholder on the client side is pushing you to move faster on deploying a new AI feature, and they're explicitly telling you to skip the data review process because \"legal always slows everything down.\" You believe skipping it creates real risk, but you don't have formal authority over this stakeholder. How do you handle it?"
+    "category": "Case/product sense \u2014 client scoping walkthroughs, articulating tradeoffs out loud, build-vs-buy reasoning",
+    "question": "A B2B SaaS company comes to you asking for help building an AI-powered lead scoring system \u2014 a model that predicts which prospects are most likely to convert to paying customers, so the sales team can prioritize who to call first. They have three years of CRM data, a marketing automation platform, and a small data team of two analysts. They currently have no machine learning infrastructure. Walk me through how you would scope this engagement: what questions you would ask, what you would recommend building versus buying, and what the biggest risks are in the first 90 days."
   },
   "history": [
-    {
-      "date": "2026-11-25",
-      "day_name": "Wednesday",
-      "pillar_label": "AI + engineering news roundup",
-      "concept_summary": "Weekly AI/eng news roundup: inference infra, agent code review, safety caps, protein design"
-    },
     {
       "date": "2026-11-26",
       "day_name": "Thursday",
@@ -61,6 +55,12 @@
       "day_name": "Thursday",
       "pillar_label": "FDE case study / client scenario",
       "concept_summary": "FDE framework for navigating compliance and data privacy constraints in regulated client environments."
+    },
+    {
+      "date": "2026-12-04",
+      "day_name": "Friday",
+      "pillar_label": "Martech & AI-in-marketing",
+      "concept_summary": "Marketing analytics measures what happened; attribution assigns channel credit; MMM models aggregate spend vs. outcomes."
     }
   ]
 }
