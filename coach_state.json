@@ -1,25 +1,19 @@
 {
   "cursors": {
-    "interview_category": 5,
+    "interview_category": 0,
     "swe": 14,
-    "fde_snippet": 5,
+    "fde_snippet": 6,
     "fde_case": 6,
     "martech": 7,
-    "leadership": 6,
+    "leadership": 7,
     "ai_ml": 14,
     "math_stats": 14
   },
   "pending_interview": {
-    "category": "Case/product sense \u2014 client scoping walkthroughs, articulating tradeoffs out loud, build-vs-buy reasoning",
-    "question": "A B2B SaaS company comes to you asking for help building an AI-powered lead scoring system \u2014 a model that predicts which prospects are most likely to convert to paying customers, so the sales team can prioritize who to call first. They have three years of CRM data, a marketing automation platform, and a small data team of two analysts. They currently have no machine learning infrastructure. Walk me through how you would scope this engagement: what questions you would ask, what you would recommend building versus buying, and what the biggest risks are in the first 90 days."
+    "category": "Martech/AI-product \u2014 personalization architecture, attribution modeling, GenAI content pipelines, measurement under privacy constraints",
+    "question": "A major retail brand runs a loyalty program and collects first-party data (purchase history, email engagement, app behavior) on roughly 20 million customers. They want to build a personalized product recommendation engine that works across email, their app, and their website, but their legal team has just restricted the use of any third-party data sources and signaled that stricter consent requirements are coming that may limit how they can use even first-party behavioral data. Walk me through how you would design the personalization architecture to be both effective today and resilient to tighter data constraints over the next 18 months."
   },
   "history": [
-    {
-      "date": "2026-11-26",
-      "day_name": "Thursday",
-      "pillar_label": "FDE case study / client scenario",
-      "concept_summary": "FDE on-site debugging: stabilize, locate, communicate, fix under time pressure."
-    },
     {
       "date": "2026-11-27",
       "day_name": "Friday",
@@ -61,6 +55,12 @@
       "day_name": "Friday",
       "pillar_label": "Martech & AI-in-marketing",
       "concept_summary": "Marketing analytics measures what happened; attribution assigns channel credit; MMM models aggregate spend vs. outcomes."
+    },
+    {
+      "date": "2026-12-05",
+      "day_name": "Saturday",
+      "pillar_label": "Engineering leadership / EM-for-AI-teams",
+      "concept_summary": "FDE org design: pod model, reporting-line tradeoffs, and the productization feedback loop."
     }
   ]
 }
