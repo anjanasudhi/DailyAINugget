@@ -1,8 +1,8 @@
 {
   "cursors": {
-    "interview_category": 0,
+    "interview_category": 1,
     "swe": 14,
-    "fde_snippet": 6,
+    "fde_snippet": 7,
     "fde_case": 6,
     "martech": 7,
     "leadership": 7,
@@ -10,16 +10,10 @@
     "math_stats": 14
   },
   "pending_interview": {
-    "category": "Martech/AI-product \u2014 personalization architecture, attribution modeling, GenAI content pipelines, measurement under privacy constraints",
-    "question": "A major retail brand runs a loyalty program and collects first-party data (purchase history, email engagement, app behavior) on roughly 20 million customers. They want to build a personalized product recommendation engine that works across email, their app, and their website, but their legal team has just restricted the use of any third-party data sources and signaled that stricter consent requirements are coming that may limit how they can use even first-party behavioral data. Walk me through how you would design the personalization architecture to be both effective today and resilient to tighter data constraints over the next 18 months."
+    "category": "Coding/DS&A \u2014 arrays & strings, hashing, trees & graphs, recursion & dynamic programming, complexity analysis (senior-level: reasoning about it, not grinding it)",
+    "question": "You are given a list of daily temperatures (as integers), where each value represents the temperature on that day. For each day, find the number of days you would have to wait until a warmer temperature. If there is no future day with a warmer temperature, the answer for that day is 0. For example, given temperatures [73, 74, 75, 71, 69, 72, 76, 73], the output should be [1, 1, 4, 2, 1, 1, 0, 0]. Describe your approach, explain the data structure you would choose and why, then analyze the time and space complexity of your solution."
   },
   "history": [
-    {
-      "date": "2026-11-27",
-      "day_name": "Friday",
-      "pillar_label": "Martech & AI-in-marketing",
-      "concept_summary": "Data clean rooms enable privacy-safe first-party data collaboration between companies without sharing raw customer data."
-    },
     {
       "date": "2026-11-28",
       "day_name": "Saturday",
@@ -61,6 +55,12 @@
       "day_name": "Saturday",
       "pillar_label": "Engineering leadership / EM-for-AI-teams",
       "concept_summary": "FDE org design: pod model, reporting-line tradeoffs, and the productization feedback loop."
+    },
+    {
+      "date": "2026-12-06",
+      "day_name": "Sunday",
+      "pillar_label": "Review & spaced-repetition quiz",
+      "concept_summary": "Weekly spaced-repetition recap and quiz across Monday-Saturday topics."
     }
   ]
 }
