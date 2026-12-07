@@ -1,25 +1,19 @@
 {
   "cursors": {
-    "interview_category": 1,
+    "interview_category": 2,
     "swe": 14,
-    "fde_snippet": 7,
+    "fde_snippet": 8,
     "fde_case": 6,
     "martech": 7,
     "leadership": 7,
-    "ai_ml": 14,
-    "math_stats": 14
+    "ai_ml": 15,
+    "math_stats": 15
   },
   "pending_interview": {
-    "category": "Coding/DS&A \u2014 arrays & strings, hashing, trees & graphs, recursion & dynamic programming, complexity analysis (senior-level: reasoning about it, not grinding it)",
-    "question": "You are given a list of daily temperatures (as integers), where each value represents the temperature on that day. For each day, find the number of days you would have to wait until a warmer temperature. If there is no future day with a warmer temperature, the answer for that day is 0. For example, given temperatures [73, 74, 75, 71, 69, 72, 76, 73], the output should be [1, 1, 4, 2, 1, 1, 0, 0]. Describe your approach, explain the data structure you would choose and why, then analyze the time and space complexity of your solution."
+    "category": "System design (general) \u2014 scalability patterns; designing common systems like a URL shortener, rate limiter, chat system, notification system",
+    "question": "Design a rate limiter (a system that restricts how many requests a user or service can make within a given time window, to protect backend systems from overload or abuse). Your interviewer wants you to cover how it works at a high level, what data store you would use and why, how you would handle the case where the service runs on multiple servers rather than one, and what tradeoffs exist between different rate-limiting algorithms (for example, a fixed window counter versus a sliding window log versus a token bucket). Walk through your design decisions."
   },
   "history": [
-    {
-      "date": "2026-11-28",
-      "day_name": "Saturday",
-      "pillar_label": "Engineering leadership / EM-for-AI-teams",
-      "concept_summary": "Build vs buy AI infrastructure: buy commodity layers, build differentiated workflows and data logic."
-    },
     {
       "date": "2026-11-29",
       "day_name": "Sunday",
@@ -61,6 +55,12 @@
       "day_name": "Sunday",
       "pillar_label": "Review & spaced-repetition quiz",
       "concept_summary": "Weekly spaced-repetition recap and quiz across Monday-Saturday topics."
+    },
+    {
+      "date": "2026-12-07",
+      "day_name": "Monday",
+      "pillar_label": "AI/ML core concepts",
+      "concept_summary": "Covariance and correlation as stats foundations; transfer learning reuses pre-trained model knowledge for new tasks."
     }
   ]
 }
