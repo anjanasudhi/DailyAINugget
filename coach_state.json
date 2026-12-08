@@ -1,8 +1,8 @@
 {
   "cursors": {
-    "interview_category": 2,
-    "swe": 14,
-    "fde_snippet": 8,
+    "interview_category": 3,
+    "swe": 15,
+    "fde_snippet": 0,
     "fde_case": 6,
     "martech": 7,
     "leadership": 7,
@@ -10,16 +10,10 @@
     "math_stats": 15
   },
   "pending_interview": {
-    "category": "System design (general) \u2014 scalability patterns; designing common systems like a URL shortener, rate limiter, chat system, notification system",
-    "question": "Design a rate limiter (a system that restricts how many requests a user or service can make within a given time window, to protect backend systems from overload or abuse). Your interviewer wants you to cover how it works at a high level, what data store you would use and why, how you would handle the case where the service runs on multiple servers rather than one, and what tradeoffs exist between different rate-limiting algorithms (for example, a fixed window counter versus a sliding window log versus a token bucket). Walk through your design decisions."
+    "category": "System design (ML/AI-specific) \u2014 RAG at scale, eval pipeline design, recommendation systems, agent platforms, feature store design",
+    "question": "You are designing a feature store \u2014 a centralized system that stores, serves, and manages the input variables (called \"features\") that machine learning models use to make predictions. Your client runs a real-time fraud detection model that scores every payment transaction within 150 milliseconds, and a separate batch risk model that re-scores all accounts nightly. Walk through how you would design a feature store that serves both use cases. Specifically: how would you handle the difference between features that must be fresh in real time versus features that are computed overnight, how would you ensure that the features used during model training are identical to those served at prediction time (a problem called \"training-serving skew\"), and what happens to downstream models when a feature definition changes?"
   },
   "history": [
-    {
-      "date": "2026-11-29",
-      "day_name": "Sunday",
-      "pillar_label": "Review & spaced-repetition quiz",
-      "concept_summary": "Weekly spaced-repetition recap and quiz across Monday-Saturday AI, Kafka, FDE, Martech, and EM topics."
-    },
     {
       "date": "2026-11-30",
       "day_name": "Monday",
@@ -61,6 +55,12 @@
       "day_name": "Monday",
       "pillar_label": "AI/ML core concepts",
       "concept_summary": "Covariance and correlation as stats foundations; transfer learning reuses pre-trained model knowledge for new tasks."
+    },
+    {
+      "date": "2026-12-08",
+      "day_name": "Tuesday",
+      "pillar_label": "Software & systems engineering",
+      "concept_summary": "Monolith vs microservices: deployment boundary, tradeoffs, and when each architecture fits."
     }
   ]
 }
