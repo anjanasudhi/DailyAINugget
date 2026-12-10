@@ -1,25 +1,19 @@
 {
   "cursors": {
-    "interview_category": 4,
+    "interview_category": 5,
     "swe": 15,
-    "fde_snippet": 1,
+    "fde_snippet": 2,
     "fde_case": 6,
-    "martech": 7,
+    "martech": 0,
     "leadership": 7,
     "ai_ml": 15,
     "math_stats": 15
   },
   "pending_interview": {
-    "category": "Behavioral/leadership \u2014 conflict resolution, prioritization under ambiguity, influence without authority, giving hard feedback, scaling a team through change",
-    "question": "You are leading an FDE engagement at a large client. Halfway through the build, your engineering lead tells you that a core technical decision made in week one \u2014 one that the client's internal architecture team championed \u2014 is going to prevent the system from scaling to the load the client actually needs. The client's architecture team is senior, territorial, and was the one who brought your firm in. How do you handle it?"
+    "category": "Case/product sense \u2014 client scoping walkthroughs, articulating tradeoffs out loud, build-vs-buy reasoning",
+    "question": "You are in a scoping conversation with a potential client: a large regional bank that wants to use AI to personalize the loan offers it surfaces to customers on its mobile app. The bank has a 20-year-old core banking system (the main software that manages accounts, transactions, and customer records) that was not designed to expose data to external tools in real time. The marketing team wants to launch in 90 days. The compliance team has flagged fair lending laws (regulations that prohibit discriminatory lending decisions). The engineering team says they can build a custom integration, but it will take six months minimum. A vendor is offering a prebuilt AI personalization platform that claims to be \"plug-and-play\" for banks. Walk me through how you would scope this engagement, what questions you would ask in the first week, and how you would frame the build-vs-buy decision for the client's leadership team."
   },
   "history": [
-    {
-      "date": "2026-12-02",
-      "day_name": "Wednesday",
-      "pillar_label": "AI + engineering news roundup",
-      "concept_summary": "Weekly AI/eng news: Amazon Ergo open model, Anthropic safety delay, Nvidia GPU tracking, OpenAI safety standards"
-    },
     {
       "date": "2026-12-03",
       "day_name": "Thursday",
@@ -61,6 +55,12 @@
       "day_name": "Wednesday",
       "pillar_label": "AI + engineering news roundup",
       "concept_summary": "AI/engineering news roundup: model deprecations, FDE growth, crypto vulnerability, open-weight models"
+    },
+    {
+      "date": "2026-12-11",
+      "day_name": "Friday",
+      "pillar_label": "Martech & AI-in-marketing",
+      "concept_summary": "AI marketing ethics: consent, disclosure obligations, and bias in targeting systems."
     }
   ]
 }
