@@ -1,25 +1,19 @@
 {
   "cursors": {
-    "interview_category": 5,
+    "interview_category": 0,
     "swe": 15,
-    "fde_snippet": 2,
+    "fde_snippet": 3,
     "fde_case": 6,
     "martech": 0,
-    "leadership": 7,
+    "leadership": 0,
     "ai_ml": 15,
     "math_stats": 15
   },
   "pending_interview": {
-    "category": "Case/product sense \u2014 client scoping walkthroughs, articulating tradeoffs out loud, build-vs-buy reasoning",
-    "question": "You are in a scoping conversation with a potential client: a large regional bank that wants to use AI to personalize the loan offers it surfaces to customers on its mobile app. The bank has a 20-year-old core banking system (the main software that manages accounts, transactions, and customer records) that was not designed to expose data to external tools in real time. The marketing team wants to launch in 90 days. The compliance team has flagged fair lending laws (regulations that prohibit discriminatory lending decisions). The engineering team says they can build a custom integration, but it will take six months minimum. A vendor is offering a prebuilt AI personalization platform that claims to be \"plug-and-play\" for banks. Walk me through how you would scope this engagement, what questions you would ask in the first week, and how you would frame the build-vs-buy decision for the client's leadership team."
+    "category": "Martech/AI-product \u2014 personalization architecture, attribution modeling, GenAI content pipelines, measurement under privacy constraints",
+    "question": "A retail brand runs a personalization engine that serves product recommendations across its website, email, and mobile app. The team historically relied on third-party cookie data (small tracking files placed by external ad networks, which let you track users across the web) to stitch together a single view of each customer's journey across channels. Browser and OS changes have now made those cookies largely unavailable. The brand still has its own first-party data (information customers directly give them, like purchase history and email opens) but it's incomplete for most users. Walk me through how you would redesign the measurement and personalization architecture for this new reality \u2014 what data foundations you'd prioritize, how you'd handle users you can't identify, and how you'd convince a skeptical CMO that the new approach is producing real lift and not just noise."
   },
   "history": [
-    {
-      "date": "2026-12-03",
-      "day_name": "Thursday",
-      "pillar_label": "FDE case study / client scenario",
-      "concept_summary": "FDE framework for navigating compliance and data privacy constraints in regulated client environments."
-    },
     {
       "date": "2026-12-04",
       "day_name": "Friday",
@@ -61,6 +55,12 @@
       "day_name": "Friday",
       "pillar_label": "Martech & AI-in-marketing",
       "concept_summary": "AI marketing ethics: consent, disclosure obligations, and bias in targeting systems."
+    },
+    {
+      "date": "2026-12-12",
+      "day_name": "Saturday",
+      "pillar_label": "Engineering leadership / EM-for-AI-teams",
+      "concept_summary": "Change management for AI: people, workflow redesign, and adoption measurement matter more than the tool."
     }
   ]
 }
