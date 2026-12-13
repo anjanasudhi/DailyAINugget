@@ -1,25 +1,19 @@
 {
   "cursors": {
-    "interview_category": 1,
+    "interview_category": 2,
     "swe": 15,
-    "fde_snippet": 4,
+    "fde_snippet": 5,
     "fde_case": 6,
     "martech": 0,
     "leadership": 0,
-    "ai_ml": 15,
-    "math_stats": 15
+    "ai_ml": 16,
+    "math_stats": 16
   },
   "pending_interview": {
-    "category": "Coding/DS&A \u2014 arrays & strings, hashing, trees & graphs, recursion & dynamic programming, complexity analysis (senior-level: reasoning about it, not grinding it)",
-    "question": "You're given a list of log entries, where each entry is a string in the format \"user_id page_id timestamp\" (all space-separated). Users can visit the same page multiple times. Write a function that returns, for each user, the top 3 most-visited pages \u2014 breaking ties by page_id alphabetically. Then analyze: what is the time and space complexity of your solution in terms of N (total number of log entries) and U (number of unique users)? Walk through your reasoning, not just the final answer."
+    "category": "System design (general) \u2014 scalability patterns; designing common systems like a URL shortener, rate limiter, chat system, notification system",
+    "question": "Design a notification system that can deliver messages to users across multiple channels: in-app, email, and SMS. The system needs to handle 10 million users, support per-user channel preferences, guarantee at-least-once delivery, and be resilient to individual channel failures (e.g. if the SMS provider goes down, the other channels should be unaffected). Walk through your high-level architecture, the key components, how you'd handle retries and failure isolation, and what tradeoffs you're making."
   },
   "history": [
-    {
-      "date": "2026-12-05",
-      "day_name": "Saturday",
-      "pillar_label": "Engineering leadership / EM-for-AI-teams",
-      "concept_summary": "FDE org design: pod model, reporting-line tradeoffs, and the productization feedback loop."
-    },
     {
       "date": "2026-12-06",
       "day_name": "Sunday",
@@ -61,6 +55,12 @@
       "day_name": "Sunday",
       "pillar_label": "Review & spaced-repetition quiz",
       "concept_summary": "Weekly spaced-repetition recap: ML stats, microservices, ethics, change management, news"
+    },
+    {
+      "date": "2026-12-14",
+      "day_name": "Monday",
+      "pillar_label": "AI/ML core concepts",
+      "concept_summary": "Sampling & CLT build intuition; transformer architecture explains how modern LLMs process language."
     }
   ]
 }
