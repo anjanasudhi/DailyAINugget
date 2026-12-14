@@ -1,8 +1,8 @@
 {
   "cursors": {
-    "interview_category": 2,
-    "swe": 15,
-    "fde_snippet": 5,
+    "interview_category": 3,
+    "swe": 16,
+    "fde_snippet": 6,
     "fde_case": 6,
     "martech": 0,
     "leadership": 0,
@@ -10,16 +10,10 @@
     "math_stats": 16
   },
   "pending_interview": {
-    "category": "System design (general) \u2014 scalability patterns; designing common systems like a URL shortener, rate limiter, chat system, notification system",
-    "question": "Design a notification system that can deliver messages to users across multiple channels: in-app, email, and SMS. The system needs to handle 10 million users, support per-user channel preferences, guarantee at-least-once delivery, and be resilient to individual channel failures (e.g. if the SMS provider goes down, the other channels should be unaffected). Walk through your high-level architecture, the key components, how you'd handle retries and failure isolation, and what tradeoffs you're making."
+    "category": "System design (ML/AI-specific) \u2014 RAG at scale, eval pipeline design, recommendation systems, agent platforms, feature store design",
+    "question": "You are designing a feature store for a large e-commerce platform that trains and serves recommendation models. The feature store needs to serve features both for online inference (a user loads a page and gets a recommendation within 100ms) and for offline training (nightly batch jobs that read millions of rows of historical user behavior). Walk through your architecture: how you'd handle the dual online/offline serving requirement, what storage systems you'd use and why, how you'd ensure the features used during training match exactly what gets served at inference time (the \"training-serving skew\" problem), and what tradeoffs you're making."
   },
   "history": [
-    {
-      "date": "2026-12-06",
-      "day_name": "Sunday",
-      "pillar_label": "Review & spaced-repetition quiz",
-      "concept_summary": "Weekly spaced-repetition recap and quiz across Monday-Saturday topics."
-    },
     {
       "date": "2026-12-07",
       "day_name": "Monday",
@@ -61,6 +55,12 @@
       "day_name": "Monday",
       "pillar_label": "AI/ML core concepts",
       "concept_summary": "Sampling & CLT build intuition; transformer architecture explains how modern LLMs process language."
+    },
+    {
+      "date": "2026-12-15",
+      "day_name": "Tuesday",
+      "pillar_label": "Software & systems engineering",
+      "concept_summary": "Event-driven architecture: events, brokers, producers/consumers, loose coupling, eventual consistency"
     }
   ]
 }
