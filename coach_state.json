@@ -1,8 +1,8 @@
 {
   "cursors": {
-    "interview_category": 3,
+    "interview_category": 4,
     "swe": 16,
-    "fde_snippet": 6,
+    "fde_snippet": 7,
     "fde_case": 6,
     "martech": 0,
     "leadership": 0,
@@ -10,16 +10,10 @@
     "math_stats": 16
   },
   "pending_interview": {
-    "category": "System design (ML/AI-specific) \u2014 RAG at scale, eval pipeline design, recommendation systems, agent platforms, feature store design",
-    "question": "You are designing a feature store for a large e-commerce platform that trains and serves recommendation models. The feature store needs to serve features both for online inference (a user loads a page and gets a recommendation within 100ms) and for offline training (nightly batch jobs that read millions of rows of historical user behavior). Walk through your architecture: how you'd handle the dual online/offline serving requirement, what storage systems you'd use and why, how you'd ensure the features used during training match exactly what gets served at inference time (the \"training-serving skew\" problem), and what tradeoffs you're making."
+    "category": "Behavioral/leadership \u2014 conflict resolution, prioritization under ambiguity, influence without authority, giving hard feedback, scaling a team through change",
+    "question": "You are a senior leader on an AI platform team. A product team that you don't directly manage is pushing hard to ship a new AI feature in two weeks. You have strong technical evidence that the feature has a bias problem that could harm a subset of users, but the product team's VP is under pressure from above to hit a launch date and is skeptical of your concerns. The product team lead tells you privately that they agree with you, but won't escalate without your support. Walk me through how you handle this."
   },
   "history": [
-    {
-      "date": "2026-12-07",
-      "day_name": "Monday",
-      "pillar_label": "AI/ML core concepts",
-      "concept_summary": "Covariance and correlation as stats foundations; transfer learning reuses pre-trained model knowledge for new tasks."
-    },
     {
       "date": "2026-12-08",
       "day_name": "Tuesday",
@@ -61,6 +55,12 @@
       "day_name": "Tuesday",
       "pillar_label": "Software & systems engineering",
       "concept_summary": "Event-driven architecture: events, brokers, producers/consumers, loose coupling, eventual consistency"
+    },
+    {
+      "date": "2026-12-16",
+      "day_name": "Wednesday",
+      "pillar_label": "AI + engineering news roundup",
+      "concept_summary": "AI news: Skydive agent, Cloudflare CPU deal, Roblox code review, Meta book-scanning lawsuit"
     }
   ]
 }
