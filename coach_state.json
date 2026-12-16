@@ -1,8 +1,8 @@
 {
   "cursors": {
-    "interview_category": 4,
+    "interview_category": 5,
     "swe": 16,
-    "fde_snippet": 7,
+    "fde_snippet": 8,
     "fde_case": 6,
     "martech": 0,
     "leadership": 0,
@@ -10,16 +10,10 @@
     "math_stats": 16
   },
   "pending_interview": {
-    "category": "Behavioral/leadership \u2014 conflict resolution, prioritization under ambiguity, influence without authority, giving hard feedback, scaling a team through change",
-    "question": "You are a senior leader on an AI platform team. A product team that you don't directly manage is pushing hard to ship a new AI feature in two weeks. You have strong technical evidence that the feature has a bias problem that could harm a subset of users, but the product team's VP is under pressure from above to hit a launch date and is skeptical of your concerns. The product team lead tells you privately that they agree with you, but won't escalate without your support. Walk me through how you handle this."
+    "category": "Case/product sense \u2014 client scoping walkthroughs, articulating tradeoffs out loud, build-vs-buy reasoning",
+    "question": "A mid-market logistics company comes to you. They want to add an AI assistant to their internal operations portal \u2014 dispatchers would use it to answer questions like 'which shipments are delayed and why?' and 'what's the best route adjustment given current traffic?' They have a team of 4 engineers, no existing ML infrastructure, and a 90-day timeline. Walk me through how you would scope this engagement, what questions you'd ask in the first week, and how you'd think about whether to build a custom model versus use an off-the-shelf AI service."
   },
   "history": [
-    {
-      "date": "2026-12-08",
-      "day_name": "Tuesday",
-      "pillar_label": "Software & systems engineering",
-      "concept_summary": "Monolith vs microservices: deployment boundary, tradeoffs, and when each architecture fits."
-    },
     {
       "date": "2026-12-09",
       "day_name": "Wednesday",
@@ -55,6 +49,12 @@
       "day_name": "Tuesday",
       "pillar_label": "Software & systems engineering",
       "concept_summary": "Event-driven architecture: events, brokers, producers/consumers, loose coupling, eventual consistency"
+    },
+    {
+      "date": "2026-12-16",
+      "day_name": "Wednesday",
+      "pillar_label": "AI + engineering news roundup",
+      "concept_summary": "AI news: Skydive agent, Cloudflare CPU deal, Roblox code review, Meta book-scanning lawsuit"
     },
     {
       "date": "2026-12-16",
