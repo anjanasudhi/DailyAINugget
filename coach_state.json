@@ -1,25 +1,19 @@
 {
   "cursors": {
-    "interview_category": 5,
+    "interview_category": 0,
     "swe": 16,
     "fde_snippet": 8,
-    "fde_case": 6,
+    "fde_case": 7,
     "martech": 0,
     "leadership": 0,
     "ai_ml": 16,
     "math_stats": 16
   },
   "pending_interview": {
-    "category": "Case/product sense \u2014 client scoping walkthroughs, articulating tradeoffs out loud, build-vs-buy reasoning",
-    "question": "A mid-market logistics company comes to you. They want to add an AI assistant to their internal operations portal \u2014 dispatchers would use it to answer questions like 'which shipments are delayed and why?' and 'what's the best route adjustment given current traffic?' They have a team of 4 engineers, no existing ML infrastructure, and a 90-day timeline. Walk me through how you would scope this engagement, what questions you'd ask in the first week, and how you'd think about whether to build a custom model versus use an off-the-shelf AI service."
+    "category": "Martech/AI-product \u2014 personalization architecture, attribution modeling, GenAI content pipelines, measurement under privacy constraints",
+    "question": "You are advising a mid-size DTC (direct-to-consumer) brand that runs paid acquisition across five channels \u2014 paid search, social, display, affiliate, and email. They want to use an AI-driven personalization layer to serve different content experiences to different customer segments on their website. At the same time, their attribution model (the system that decides which marketing touchpoints get credit for a purchase) is breaking down because third-party cookies are being deprecated and their current last-click model is no longer reliable. Walk me through how you would approach rebuilding their attribution model under these privacy constraints, how you would design the personalization layer so that it doesn't create measurement conflicts with the attribution work, and how you would advise them to measure whether the personalization is actually driving incremental revenue versus just reordering who was already going to buy."
   },
   "history": [
-    {
-      "date": "2026-12-09",
-      "day_name": "Wednesday",
-      "pillar_label": "AI + engineering news roundup",
-      "concept_summary": "AI/engineering news roundup: model deprecations, FDE growth, crypto vulnerability, open-weight models"
-    },
     {
       "date": "2026-12-11",
       "day_name": "Friday",
@@ -61,6 +55,12 @@
       "day_name": "Wednesday",
       "pillar_label": "AI + engineering news roundup",
       "concept_summary": "AI news: Skydive agent, Cloudflare CPU deal, Roblox code review, Meta book-scanning lawsuit"
+    },
+    {
+      "date": "2026-12-17",
+      "day_name": "Thursday",
+      "pillar_label": "FDE case study / client scenario",
+      "concept_summary": "Translate a business KPI into a scoped technical solution via decomposition and data-fit."
     }
   ]
 }
