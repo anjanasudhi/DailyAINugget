@@ -1,25 +1,19 @@
 {
   "cursors": {
-    "interview_category": 0,
+    "interview_category": 1,
     "swe": 16,
-    "fde_snippet": 8,
+    "fde_snippet": 0,
     "fde_case": 7,
-    "martech": 0,
+    "martech": 1,
     "leadership": 0,
     "ai_ml": 16,
     "math_stats": 16
   },
   "pending_interview": {
-    "category": "Martech/AI-product \u2014 personalization architecture, attribution modeling, GenAI content pipelines, measurement under privacy constraints",
-    "question": "You are advising a mid-size DTC (direct-to-consumer) brand that runs paid acquisition across five channels \u2014 paid search, social, display, affiliate, and email. They want to use an AI-driven personalization layer to serve different content experiences to different customer segments on their website. At the same time, their attribution model (the system that decides which marketing touchpoints get credit for a purchase) is breaking down because third-party cookies are being deprecated and their current last-click model is no longer reliable. Walk me through how you would approach rebuilding their attribution model under these privacy constraints, how you would design the personalization layer so that it doesn't create measurement conflicts with the attribution work, and how you would advise them to measure whether the personalization is actually driving incremental revenue versus just reordering who was already going to buy."
+    "category": "Coding/DS&A \u2014 arrays & strings, hashing, trees & graphs, recursion & dynamic programming, complexity analysis (senior-level: reasoning about it, not grinding it)",
+    "question": "You are given a list of daily temperatures (integers), where each value represents the temperature on that day. For each day, find the number of days you would have to wait until a warmer temperature. If there is no future day with a warmer temperature, the answer for that day is 0. For example, given [73, 74, 75, 71, 69, 72, 76, 73], the output should be [1, 1, 4, 2, 1, 1, 0, 0]. Describe your approach, explain why it works, give the time and space complexity of your solution, and discuss whether there is a tradeoff between a naive approach and an optimal one."
   },
   "history": [
-    {
-      "date": "2026-12-11",
-      "day_name": "Friday",
-      "pillar_label": "Martech & AI-in-marketing",
-      "concept_summary": "AI marketing ethics: consent, disclosure obligations, and bias in targeting systems."
-    },
     {
       "date": "2026-12-12",
       "day_name": "Saturday",
@@ -61,6 +55,12 @@
       "day_name": "Thursday",
       "pillar_label": "FDE case study / client scenario",
       "concept_summary": "Translate a business KPI into a scoped technical solution via decomposition and data-fit."
+    },
+    {
+      "date": "2026-12-18",
+      "day_name": "Friday",
+      "pillar_label": "Martech & AI-in-marketing",
+      "concept_summary": "Personalization engines use content-based, collaborative, and hybrid filtering to recommend items."
     }
   ]
 }
