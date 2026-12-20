@@ -1,8 +1,8 @@
 {
   "cursors": {
-    "interview_category": 2,
+    "interview_category": 3,
     "swe": 16,
-    "fde_snippet": 1,
+    "fde_snippet": 2,
     "fde_case": 7,
     "martech": 1,
     "leadership": 1,
@@ -10,16 +10,10 @@
     "math_stats": 16
   },
   "pending_interview": {
-    "category": "System design (general) \u2014 scalability patterns; designing common systems like a URL shortener, rate limiter, chat system, notification system",
-    "question": "Design a rate limiter \u2014 a system that prevents any single user from making more requests to an API than a defined limit allows (for example, no more than 100 requests per minute per user). Walk through the components you would need, how you would store and check the usage counts, what happens when you have multiple servers all receiving requests from the same user, and how you would handle edge cases. Discuss at least two different algorithmic strategies for tracking request rates and the tradeoffs between them."
+    "category": "System design (ML/AI-specific) \u2014 RAG at scale, eval pipeline design, recommendation systems, agent platforms, feature store design",
+    "question": "You are designing a Retrieval-Augmented Generation (RAG) system \u2014 one where an AI language model answers questions by first searching a large document store and using the retrieved results as context \u2014 that needs to serve a client with roughly 50 million documents, thousands of concurrent users, and a strict requirement that answers must reflect documents updated within the last 15 minutes. Walk through the full architecture: how you would store and index the documents so they can be searched quickly, how you would handle near-real-time updates to the index without degrading query performance, how you would evaluate whether the system is actually returning good answers (not just fast ones), and what you would do when the retrieved documents conflict with each other or with the model's own training knowledge."
   },
   "history": [
-    {
-      "date": "2026-12-13",
-      "day_name": "Sunday",
-      "pillar_label": "Review & spaced-repetition quiz",
-      "concept_summary": "Weekly spaced-repetition recap: ML stats, microservices, ethics, change management, news"
-    },
     {
       "date": "2026-12-14",
       "day_name": "Monday",
@@ -61,6 +55,12 @@
       "day_name": "Saturday",
       "pillar_label": "Engineering leadership / EM-for-AI-teams",
       "concept_summary": "How to define, distinguish, and evaluate AI Engineer vs ML Engineer vs MLOps roles when hiring."
+    },
+    {
+      "date": "2026-12-20",
+      "day_name": "Sunday",
+      "pillar_label": "Review & spaced-repetition quiz",
+      "concept_summary": "Weekly spaced-repetition recap covering event-driven arch, AI news, FDE decomposition, personalization, and AI hiring roles."
     }
   ]
 }
