@@ -1,8 +1,8 @@
 {
   "cursors": {
-    "interview_category": 4,
-    "swe": 16,
-    "fde_snippet": 3,
+    "interview_category": 5,
+    "swe": 17,
+    "fde_snippet": 4,
     "fde_case": 7,
     "martech": 1,
     "leadership": 1,
@@ -10,16 +10,10 @@
     "math_stats": 17
   },
   "pending_interview": {
-    "category": "Behavioral/leadership \u2014 conflict resolution, prioritization under ambiguity, influence without authority, giving hard feedback, scaling a team through change",
-    "question": "Tell me about a time you had a strong conviction that a technical direction your team was pursuing was the wrong one, but the engineers pushing it were more technically expert in that specific area than you. How did you handle the disagreement, what was the outcome, and what would you do differently?"
+    "category": "Case/product sense \u2014 client scoping walkthroughs, articulating tradeoffs out loud, build-vs-buy reasoning",
+    "question": "A mid-size financial services client tells you their internal reporting dashboard is \"too slow\" \u2014 analysts are waiting 20-30 seconds for dashboards to load, and it's hurting productivity. They currently have no caching layer in place. You have three options on the table: add a simple in-memory cache inside the existing application, stand up a dedicated caching service like Redis, or push expensive pre-computation of reports to a nightly batch job so dashboards always load from pre-built results. Walk me through how you would scope this problem with the client before recommending one of these paths."
   },
   "history": [
-    {
-      "date": "2026-12-15",
-      "day_name": "Tuesday",
-      "pillar_label": "Software & systems engineering",
-      "concept_summary": "Event-driven architecture: events, brokers, producers/consumers, loose coupling, eventual consistency"
-    },
     {
       "date": "2026-12-16",
       "day_name": "Wednesday",
@@ -61,6 +55,12 @@
       "day_name": "Monday",
       "pillar_label": "AI/ML core concepts",
       "concept_summary": "Hypothesis testing and p-values; self-attention and multi-head attention in transformers"
+    },
+    {
+      "date": "2026-12-22",
+      "day_name": "Tuesday",
+      "pillar_label": "Software & systems engineering",
+      "concept_summary": "Caching layers store frequently accessed data closer to users to reduce latency."
     }
   ]
 }
