@@ -1,8 +1,8 @@
 {
   "cursors": {
-    "interview_category": 5,
+    "interview_category": 0,
     "swe": 17,
-    "fde_snippet": 4,
+    "fde_snippet": 5,
     "fde_case": 7,
     "martech": 1,
     "leadership": 1,
@@ -10,16 +10,10 @@
     "math_stats": 17
   },
   "pending_interview": {
-    "category": "Case/product sense \u2014 client scoping walkthroughs, articulating tradeoffs out loud, build-vs-buy reasoning",
-    "question": "A mid-size financial services client tells you their internal reporting dashboard is \"too slow\" \u2014 analysts are waiting 20-30 seconds for dashboards to load, and it's hurting productivity. They currently have no caching layer in place. You have three options on the table: add a simple in-memory cache inside the existing application, stand up a dedicated caching service like Redis, or push expensive pre-computation of reports to a nightly batch job so dashboards always load from pre-built results. Walk me through how you would scope this problem with the client before recommending one of these paths."
+    "category": "Martech/AI-product \u2014 personalization architecture, attribution modeling, GenAI content pipelines, measurement under privacy constraints",
+    "question": "A B2B SaaS company runs a personalization engine that recommends relevant product features and content to users inside their platform. The team wants to layer in a generative AI component \u2014 specifically, using a large language model to write dynamic in-app messages tailored to each user's behavior history. The CPO is excited, but the data team raises two concerns: first, behavior history contains signals that may be considered personal data under privacy regulations, and second, there's currently no clean way to measure whether the AI-generated messages actually drive the outcomes they care about (adoption of the recommended features), as opposed to some other variable. How would you approach the design of this system to address both concerns \u2014 and how would you structure the measurement framework to give the team confidence that the generative layer is adding real value?"
   },
   "history": [
-    {
-      "date": "2026-12-16",
-      "day_name": "Wednesday",
-      "pillar_label": "AI + engineering news roundup",
-      "concept_summary": "AI news: Skydive agent, Cloudflare CPU deal, Roblox code review, Meta book-scanning lawsuit"
-    },
     {
       "date": "2026-12-16",
       "day_name": "Wednesday",
@@ -61,6 +55,12 @@
       "day_name": "Tuesday",
       "pillar_label": "Software & systems engineering",
       "concept_summary": "Caching layers store frequently accessed data closer to users to reduce latency."
+    },
+    {
+      "date": "2026-12-23",
+      "day_name": "Wednesday",
+      "pillar_label": "AI + engineering news roundup",
+      "concept_summary": "AI chip export controls, agent security, local model inference, and AI code verification"
     }
   ]
 }
