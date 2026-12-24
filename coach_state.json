@@ -1,25 +1,19 @@
 {
   "cursors": {
-    "interview_category": 0,
+    "interview_category": 1,
     "swe": 17,
     "fde_snippet": 5,
-    "fde_case": 7,
+    "fde_case": 8,
     "martech": 1,
     "leadership": 1,
     "ai_ml": 17,
     "math_stats": 17
   },
   "pending_interview": {
-    "category": "Martech/AI-product \u2014 personalization architecture, attribution modeling, GenAI content pipelines, measurement under privacy constraints",
-    "question": "A B2B SaaS company runs a personalization engine that recommends relevant product features and content to users inside their platform. The team wants to layer in a generative AI component \u2014 specifically, using a large language model to write dynamic in-app messages tailored to each user's behavior history. The CPO is excited, but the data team raises two concerns: first, behavior history contains signals that may be considered personal data under privacy regulations, and second, there's currently no clean way to measure whether the AI-generated messages actually drive the outcomes they care about (adoption of the recommended features), as opposed to some other variable. How would you approach the design of this system to address both concerns \u2014 and how would you structure the measurement framework to give the team confidence that the generative layer is adding real value?"
+    "category": "Coding/DS&A \u2014 arrays & strings, hashing, trees & graphs, recursion & dynamic programming, complexity analysis (senior-level: reasoning about it, not grinding it)",
+    "question": "You have a list of log entries, where each entry is a string in the format \"user_id:timestamp:action\". You need to find all users who performed the same sequence of three consecutive actions more than once \u2014 meaning the same action appeared in the same order, back-to-back, in that user's history at least twice at different points in time. Describe the data structure you would use to group and track sequences per user, walk through how you would detect duplicates efficiently, and analyze the time and space complexity of your approach. What edge cases would you watch for?"
   },
   "history": [
-    {
-      "date": "2026-12-16",
-      "day_name": "Wednesday",
-      "pillar_label": "AI + engineering news roundup",
-      "concept_summary": "AI news: Skydive agent, Cloudflare CPU deal, Roblox code review, Meta book-scanning lawsuit"
-    },
     {
       "date": "2026-12-17",
       "day_name": "Thursday",
@@ -61,6 +55,12 @@
       "day_name": "Wednesday",
       "pillar_label": "AI + engineering news roundup",
       "concept_summary": "AI chip export controls, agent security, local model inference, and AI code verification"
+    },
+    {
+      "date": "2026-12-24",
+      "day_name": "Thursday",
+      "pillar_label": "FDE case study / client scenario",
+      "concept_summary": "Managing scope creep under deadline pressure in client-facing FDE engagements"
     }
   ]
 }
