@@ -1,25 +1,19 @@
 {
   "cursors": {
-    "interview_category": 1,
+    "interview_category": 2,
     "swe": 17,
-    "fde_snippet": 5,
+    "fde_snippet": 6,
     "fde_case": 8,
-    "martech": 1,
+    "martech": 2,
     "leadership": 1,
     "ai_ml": 17,
     "math_stats": 17
   },
   "pending_interview": {
-    "category": "Coding/DS&A \u2014 arrays & strings, hashing, trees & graphs, recursion & dynamic programming, complexity analysis (senior-level: reasoning about it, not grinding it)",
-    "question": "You have a list of log entries, where each entry is a string in the format \"user_id:timestamp:action\". You need to find all users who performed the same sequence of three consecutive actions more than once \u2014 meaning the same action appeared in the same order, back-to-back, in that user's history at least twice at different points in time. Describe the data structure you would use to group and track sequences per user, walk through how you would detect duplicates efficiently, and analyze the time and space complexity of your approach. What edge cases would you watch for?"
+    "category": "System design (general) \u2014 scalability patterns; designing common systems like a URL shortener, rate limiter, chat system, notification system",
+    "question": "Design a large-scale notification delivery system that must support at least three channels (push, email, SMS) with per-user channel preferences, guaranteed at-least-once delivery, and observability into delivery status. The system needs to handle 10 million notification events per hour at peak, with sub-5-second p99 latency from trigger to delivery attempt. Walk through your architecture, the tradeoffs in your queue and fan-out strategy, how you handle channel-specific rate limits and failures, and where exactly you'd accept duplicate delivery risk versus idempotency overhead."
   },
   "history": [
-    {
-      "date": "2026-12-17",
-      "day_name": "Thursday",
-      "pillar_label": "FDE case study / client scenario",
-      "concept_summary": "Translate a business KPI into a scoped technical solution via decomposition and data-fit."
-    },
     {
       "date": "2026-12-18",
       "day_name": "Friday",
@@ -61,6 +55,12 @@
       "day_name": "Thursday",
       "pillar_label": "FDE case study / client scenario",
       "concept_summary": "Managing scope creep under deadline pressure in client-facing FDE engagements"
+    },
+    {
+      "date": "2026-12-25",
+      "day_name": "Friday",
+      "pillar_label": "Martech & AI-in-marketing",
+      "concept_summary": "Attribution modeling tradeoffs: MTA vs MMM vs incrementality in cookieless measurement stacks."
     }
   ]
 }
