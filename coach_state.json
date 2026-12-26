@@ -1,25 +1,19 @@
 {
   "cursors": {
-    "interview_category": 2,
+    "interview_category": 3,
     "swe": 17,
-    "fde_snippet": 6,
+    "fde_snippet": 7,
     "fde_case": 8,
     "martech": 2,
-    "leadership": 1,
+    "leadership": 2,
     "ai_ml": 17,
     "math_stats": 17
   },
   "pending_interview": {
-    "category": "System design (general) \u2014 scalability patterns; designing common systems like a URL shortener, rate limiter, chat system, notification system",
-    "question": "Design a large-scale notification delivery system that must support at least three channels (push, email, SMS) with per-user channel preferences, guaranteed at-least-once delivery, and observability into delivery status. The system needs to handle 10 million notification events per hour at peak, with sub-5-second p99 latency from trigger to delivery attempt. Walk through your architecture, the tradeoffs in your queue and fan-out strategy, how you handle channel-specific rate limits and failures, and where exactly you'd accept duplicate delivery risk versus idempotency overhead."
+    "category": "System design (ML/AI-specific) \u2014 RAG at scale, eval pipeline design, recommendation systems, agent platforms, feature store design",
+    "question": "You're designing a feature store to serve both online (sub-10ms p99) and offline (batch training) use cases for a recommendation system that trains daily and serves 500K requests per second at peak. The feature set includes pre-computed user embeddings, real-time behavioral signals (last-N interactions), and slowly-changing entity features (item metadata updated weekly). Walk through your storage architecture, how you handle the online/offline consistency problem, your approach to feature versioning for reproducible training, and where point-in-time correctness is worth the engineering cost versus where you'd accept approximation."
   },
   "history": [
-    {
-      "date": "2026-12-18",
-      "day_name": "Friday",
-      "pillar_label": "Martech & AI-in-marketing",
-      "concept_summary": "Personalization engines use content-based, collaborative, and hybrid filtering to recommend items."
-    },
     {
       "date": "2026-12-19",
       "day_name": "Saturday",
@@ -61,6 +55,12 @@
       "day_name": "Friday",
       "pillar_label": "Martech & AI-in-marketing",
       "concept_summary": "Attribution modeling tradeoffs: MTA vs MMM vs incrementality in cookieless measurement stacks."
+    },
+    {
+      "date": "2026-12-26",
+      "day_name": "Saturday",
+      "pillar_label": "Engineering leadership / EM-for-AI-teams",
+      "concept_summary": "Research vs. applied AI team split: structure, failure modes, and org design tradeoffs."
     }
   ]
 }
